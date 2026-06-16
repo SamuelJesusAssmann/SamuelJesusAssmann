@@ -1,6 +1,7 @@
 # Hello, I'm Samuel 👋
 
 IT Support professional focused on Linux, Docker, Networking and Infrastructure.
+Currently building hands-on experience in Linux Administration, Docker, Active Directory and Infrastructure Automation.
 
 ## About Me
 
