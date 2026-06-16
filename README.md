@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hello, I'm Samuel 👋
 
-<!--
-**SamuelJesusAssmann/SamuelJesusAssmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support professional focused on Linux, Docker, Networking and Infrastructure.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 IT Support Analyst
+- 🐧 Linux Enthusiast
+- 🐳 Docker and Containers
+- 🌐 Networking
+- 🏠 Building Homelab Projects
+- ☁️ Learning Cloud and Infrastructure
+
+## Featured Projects
+
+### Aura Lab
+Infrastructure laboratory focused on:
+
+- Linux Administration
+- Active Directory
+- Docker
+- Networking
+- Troubleshooting
+-----
+  ## Current Focus
+
+- Linux Administration
+- Docker
+- Windows Server & Active Directory
+- Networking
+- Infrastructure Automation
+---------
+### Debian Docker Homelab
+
+Personal Debian server used to learn:
+
+- Docker
+- Reverse Proxies
+- Linux Services
+- Monitoring
+------
+## Technologies
+
+![Linux](https://img.shields.io/badge/Linux-Debian-red)
+![Docker](https://img.shields.io/badge/Docker-2496ED)
+![Networking](https://img.shields.io/badge/Networking-blue)
+![Git](https://img.shields.io/badge/Git-F05032)
+
+## Connect
+
+- LinkedIn: www.linkedin.com/in/samuel-jesus-assmann-de-moura
+
+  ## Repositories
+
+- [🏗️ Aura Lab Infrastructure Project](https://github.com/SamuelJesusAssmann/Aura-Lab)
+- [🏢 Server AD - Aura Lab](https://github.com/SamuelJesusAssmann/aura-lab-server-ad)
+- [🐧 Aura Systems - Docker Debian Homelab](https://github.com/SamuelJesusAssmann/docker-debian-homelab)
